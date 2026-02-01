@@ -1,0 +1,60 @@
+:root {
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --text: #000000;
+  --accent: #000000;
+}
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "San Francisco", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+a { color: var(--text); text-decoration: underline; }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.panel { background: var(--panel); border: none; border-radius: 10px; padding: 20px; }
+.title { font-size: 36px; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.02em; }
+.subtitle { font-size: 18px; font-weight: 600; margin-bottom: 12px; }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  height: 36px;
+  padding: 0 16px;
+  min-width: 140px;
+  font-size: 14px;
+  line-height: 36px;
+  cursor: pointer;
+}
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.input { background: #fff; color: var(--text); border: 1px solid #000; padding: 8px; border-radius: 6px; }
+.tableWrap { max-height: 320px; overflow: auto; border: 1px solid #000; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 8px 10px; border-bottom: 1px solid #000; text-align: left; }
+th { position: sticky; top: 0; background: #fff; }
+td, th { white-space: nowrap; }
+.tableFooter { display: flex; justify-content: flex-end; margin-top: 8px; }
+.limitBox { display: inline-flex; align-items: center; gap: 8px; }
+.progress { height: 4px; width: 100%; background: #fff; border: 1px solid #000; border-radius: 4px; overflow: hidden; }
+.progressBar { height: 100%; width: 40%; background: #000; animation: indet 1.2s infinite linear; }
+@keyframes indet {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(50%); }
+  100% { transform: translateX(200%); }
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  padding: 6px 12px;
+  font-size: 13px;
+  line-height: 1;
+}
